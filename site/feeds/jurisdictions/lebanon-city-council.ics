@@ -9,12 +9,12 @@ X-WR-CALNAME:City of Lebanon City Council
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 SUMMARY:City of Lebanon — City Council
-DTSTART;TZID=America/Chicago:20261215T180000
+DTSTART;TZID=America/Chicago:20270105T180000
 DURATION:PT1H
-UID:8d9f6c3e07d32f00@tn-town-hall-pass
+UID:eb8c7acc5dc2440d@tn-town-hall-pass
 DESCRIPTION:City Council Agenda\nAgenda: https://www.lebanontn.org/AgendaC
- enter/ViewFile/Agenda/_12152026-1009\nSource: https://www.lebanontn.org/Ag
+ enter/ViewFile/Agenda/_01052027-1011\nSource: https://www.lebanontn.org/Ag
  endaCenter/City-Council-5
-URL:https://www.lebanontn.org/AgendaCenter/ViewFile/Agenda/_12152026-1009
+URL:https://www.lebanontn.org/AgendaCenter/ViewFile/Agenda/_01052027-1011
 END:VEVENT
 END:VCALENDAR

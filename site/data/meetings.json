@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-29T18:52:01.225984+00:00",
-  "meeting_count": 0,
-  "counties": [],
-  "jurisdictions": [],
-  "meetings": []
+  "generated_at": "2026-12-30T23:04:37.215162+00:00",
+  "meeting_count": 1,
+  "counties": [
+    "Wilson"
+  ],
+  "jurisdictions": [
+    {
+      "source_id": "lebanon-city-council",
+      "jurisdiction": "City of Lebanon",
+      "body": "City Council",
+      "county": "Wilson",
+      "category": "city_council",
+      "feed": "feeds/jurisdictions/lebanon-city-council.ics"
+    }
+  ],
+  "meetings": [
+    {
+      "uid": "eb8c7acc5dc2440d@tn-town-hall-pass",
+      "source_id": "lebanon-city-council",
+      "jurisdiction": "City of Lebanon",
+      "body": "City Council",
+      "county": "Wilson",
+      "category": "city_council",
+      "title": "City Council Agenda",
+      "start": "2027-01-05T18:00:00-06:00",
+      "end": null,
+      "location": null,
+      "address": null,
+      "agenda_url": "https://www.lebanontn.org/AgendaCenter/ViewFile/Agenda/_01052027-1011",
+      "source_url": "https://www.lebanontn.org/AgendaCenter/City-Council-5",
+      "notes": null
+    }
+  ]
 }
